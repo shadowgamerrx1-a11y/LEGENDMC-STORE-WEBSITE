@@ -117,13 +117,13 @@
           "badge": ""
         },
         {
-          "name": "10 crate keys",
+          "name": "11 crate keys",
           "amount": "x10",
           "image": "assets/key.png",
           "price": { "INR": 399, "USD": 4.99 },
-          "colour": "#a855f7",
+          "colour": "red",
           "tagline": "A solid bundle with a bonus key.",
-          "perks": ["10 common crate keys", "+1 bonus key"],
+          "perks": ["11 Legend crate keys", "+1 bonus key"],
           "featured": true,
           "badge": "Best value"
         },
@@ -131,10 +131,10 @@
           "name": "25 crate keys",
           "amount": "x25",
           "image": "assets/key.png",
-          "price": { "INR": 899, "USD": 11.99 },
-          "colour": "magenta",
+          "price": { "INR": 599, "USD": 6.45 },
+          "colour": "#FA8072",
           "tagline": "For serious crate openers.",
-          "perks": ["25 common crate keys", "+5 legendary crate keys"],
+          "perks": ["25 Fire crate keys", "+5 Fire crate keys"],
           "featured": false,
           "badge": "Collector"
         }
