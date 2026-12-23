@@ -106,13 +106,13 @@
       "buttonText": "Buy keys",
       "cards": [
         {
-          "name": "3 crate keys",
-          "amount": "x3",
+          "name": "6 crate keys",
+          "amount": "x6",
           "image": "assets/key.png",
-          "price": { "INR": 149, "USD": 1.99 },
-          "colour": "purple",
+          "price": { "INR": 50, "USD": 0.54},
+          "colour": "green",
           "tagline": "Try your luck on the common crate.",
-          "perks": ["3 common crate keys", "Works on all crates"],
+          "perks": ["6 Voter crate keys", "Works on Voter crate"],
           "featured": false,
           "badge": ""
         },
