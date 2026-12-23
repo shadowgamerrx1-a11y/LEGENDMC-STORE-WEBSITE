@@ -132,7 +132,7 @@
           "amount": "x25",
           "image": "assets/key.png",
           "price": { "INR": 599, "USD": 6.45 },
-          "colour": "#FA8072",
+          "colour": "Yellow",
           "tagline": "For serious crate openers.",
           "perks": ["25 Fire crate keys", "+5 Fire crate keys"],
           "featured": false,
