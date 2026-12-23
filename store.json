@@ -80,6 +80,17 @@
           "perks": ["12,000 in-game coins", "+2,000 bonus coins"],
           "featured": false,
           "badge": "Best value"
+        },
+        {
+          "name": "20,000 coins",
+          "amount": "12K",
+          "image": "assets/coin.png",
+          "price": { "INR": 999, "USD": 10.76 },
+          "colour": "red",
+          "tagline": "Best value for regular players.",
+          "perks": ["20,000 in-game coins", "+5,000 bonus coins"],
+          "featured": false,
+          "badge": "Premium"
         }
       ]
     },
