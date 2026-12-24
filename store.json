@@ -126,12 +126,23 @@
           "perks": ["11 Legend crate keys", "+1 bonus key"],
           "featured": true,
           "badge": "Best value"
+        }
+        {
+          "name": "20 crate keys",
+          "amount": "x20",
+          "image": "assets/key.png",
+          "price": { "INR": 599, "USD": 6.45 },
+          "colour": "Yellow",
+          "tagline": "For serious crate openers.",
+          "perks": ["20 Fire crate keys", "+5 Fire crate keys"],
+          "featured": false,
+          "badge": "Collector"
         },
         {
           "name": "25 crate keys",
           "amount": "x25",
           "image": "assets/key.png",
-          "price": { "INR": 599, "USD": 6.45 },
+          "price": { "INR": 659, "USD": 7.10 },
           "colour": "Yellow",
           "tagline": "For serious crate openers.",
           "perks": ["25 Fire crate keys", "+5 Fire crate keys"],
